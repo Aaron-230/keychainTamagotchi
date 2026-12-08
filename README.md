@@ -9,9 +9,11 @@ I wanted a Tamagotchi I would actually carry every day, and I wanted it to react
 
 ## Pictures
 
-Here is a Image of 3D Model of the PCB which I made in KiCAD!!!
+Here are the screenshots of the Schematic, PCB and 3D Model of the PCB which I made in KiCAD!!!
 
-![3D model](https://github.com/Aaron-230/keychainTamagotchi/blob/main/Screenshot.png)
+![Scehmatic](https://github.com/Aaron-230/keychainTamagotchi/blob/main/Screenshot-Schematic.png)
+![PCB](https://github.com/Aaron-230/keychainTamagotchi/blob/main/Screenshot-PCB.png)
+![3D model](https://github.com/Aaron-230/keychainTamagotchi/blob/main/Screenshot-3D%20Model.png)
 
 ## Features
 
