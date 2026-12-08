@@ -1,0 +1,12 @@
+Name,Purpose,Quantity,Total Cost (USD),Link,Distributor
+Keychain Tamagotchi PCB,Custom main board,1,30,https://jlcpcb.com,JLCPCB
+Seeed Studio XIAO ESP32-S3 Plus,Microcontroller,1,10.78,https://robocraze.com/products/seeed-studio-xiao-esp32s3-plus-wifi-and-bluetooth-development-board,Robocraze
+OLED Display,Display,1,2.23,https://robocraze.com/products/0-96in-oled-display-module-4pin,Robocraze
+DHT11,Humidity and Temperature Sensor,1,0.59,https://robocraze.com/products/dht11-humidity-temperature-sensor-module?_pos=1&_sid=d6ff24292&_ss=r,Robocraze
+MPU6050 Module,Motion Sensor,1,2.2,https://robu.in/product/mpu-6050-gyro-sensor-2-accelerometer/,Robu
+Cherry MX Switch,Buttons,2,8.64,https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/cherry-mx-rgb-switch/,Meckeys
+MX Keycap,Button Caps,2,3.24,https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-cherry-translucent-keycap-1u/,Meckeys
+10k Resistor,DHT11 Pull-up,1,0.1,https://robu.in/product/mfr-25frf52-10k-yageo-metal-film-resistors-10k%CF%89-250mw-%C2%B1100ppm-%E2%84%83-%C2%B11-plugind2-4xl6-3mm-through-hole-resistors-rohs/,Robu
+SPDT Slide Switch,Power Switch,1,0.6,https://robu.in/product/mini-mts-203-6-pin-dpdt-6a-125vac-toggle-switch-pack-of-5/,Robu
+3.7V 1000mAh 1S LiPo Battery,Battery,1,4.02,https://robu.in/product/wly394058-1000mah-3-7v-single-cell-rechargeable-lipo-battery/,Robu
+Keyring,Keychain Attachment,1,2.2,https://www.amazon.in/Keychain-Hardware-Wristlet-Lanyards-Accessories/dp/B0H6HGJXGN/ref=sr_1_8?dib=eyJ2IjoiMSJ9.-i3rK1_UJBnoRYlfdWesq2C5EOx4SEs48Qb7yZ10c98A4JLHftWtDzhj29xWWL6t6RJOvcK7jaVvPfIUS3EsPHHGBZK3slgbw4LsPyKCNZ0yUkpEtPIWzOXvKtjK77Y0nT97R2XvKPp9CtjcDWRaI38kvxI461HlluVKbB7V_oB_Mk_trzRXo2on0RSZi3QVLr70KQVFcW9M2ZiMrZWT42PR2ZLVvvwkipEqh9ftRbpsMcRLXmKv3ZasjmDtm_SBSw3LckJyVV6paDBD8BIOwJSfuySpfm-nUhdVUuSST38.ui7yegXQGv_BgsxhPXzFTKWoFjl6QhyNA71GrjKuFhM&dib_tag=se&keywords=keychain%2Baccessories&qid=1796757937&sr=8-8&th=1,Amazon
