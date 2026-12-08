@@ -47,20 +47,6 @@ Here is a Image of 3D Model of the PCB which I made in KiCAD!!!
 
 Everything is wired on the PCB, so no extra wiring diagram is needed.
 
-## How to assemble
-
-1. **Check the PCB.** Look over the board for shorts or damage before soldering anything.
-2. **Solder the 10k resistor (R1)** next to the DHT11 footprint.
-3. **Solder the XIAO ESP32-S3-Plus (U1)** onto its footprint. Line up the USB-C end with the board edge and make sure every castellated pad (and the bottom pads) are soldered.
-4. **Solder the slide power switch (SW3).**
-5. **Solder the DHT11 (U2).** Check the pin orientation against the silkscreen: pin 1 is VDD and pin 4 is GND.
-6. **Solder the OLED header (J1).** Pin 1 is GND and pin 2 is 3.3 V. The pin order on many OLED modules is GND, VCC, SCL, SDA, so check yours against the silkscreen before plugging it in.
-7. **Solder the motion sensor header (J2).** Pin 1 is 3.3 V, pin 2 is GND, pin 3 is SCL and pin 4 is SDA. Plug in the MPU6050 breakout.
-8. **Install the two Cherry MX switches (SW1, SW2)** and solder them. Fit the keycaps afterwards.
-9. **Connect the battery** to the BAT-IN pads, with the correct polarity, and keep the power switch off while doing so.
-10. **Test before enclosing.** Plug in USB-C, flash the firmware (see below) and check that the screen, buttons, shake detection and temperature readout all work.
-11. **Attach a keyring** through the mounting hole on the right-hand side of the board.
-
 ## How to flash
 
 1. Install the [Arduino IDE](https://www.arduino.cc/en/software).
